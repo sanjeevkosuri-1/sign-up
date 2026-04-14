@@ -1,0 +1,122 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(150deg, #eee, #ddd);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(155deg, purple, blue);
+}
+.container{
+    width: 850px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.342);
+    border: 1px solid purple;
+    border-radius: 5px;
+    overflow: hidden;
+    background-color: white;
+}
+.container .left{
+    width: 40%;
+    height: 510px;
+    background-color: purple;
+    background: url(https://avinuty.ac.in/sites/avinuty.ac.in/files/styles/department_banner/public/2023-09/susan-q-yin-2JIvboGLeho-unsplash.jpg?itok=PmcUHCAn);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.container .left .child{
+    width:100%;
+    height:510px;
+    position: relative;
+    background: rgba(128, 0, 128, 0.132);
+}
+.container .right{
+    width: 60%;
+    height: 510px;
+    padding: 0 10px;   
+}
+.container .title h1{
+    color: purple;
+}
+.container .title p{
+    font-size: 14px;
+    margin: 10px 0;
+}
+.container .right form{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5em 1em;
+    flex-wrap: wrap;
+}
+.right form .input-field{
+    width: 30%;
+}
+.right form .input-field label{
+    color: black;
+}
+.right form .input-field input, .right form .input-field select{
+    width: 100%;
+    padding: 6px;
+    border-radius: 5px;
+    color: black;
+    border: 2px solid grey;
+    outline: none;
+    margin-bottom: 15px;
+}
+.right form .input-field input:focus{
+    border: 3px solid purple;
+}
+.right form .input-field:focus-within label{
+    color: purple;
+    font-weight: 680;
+}
+.right form .input-field select:focus-within{
+    border: 3px solid purple;
+}
+.right form .input-field select:focus-within option{
+    color: purple;
+    font-weight: 680;
+}
+.container .right .input-group1 textarea{
+    width: 97%;
+    margin: 0 0.5em;
+    resize: none;
+    outline: none;
+}
+.right .input-group1:focus-within label{
+    color: purple;
+    font-weight: 680;
+}
+.right .input-group1:focus-within textarea{
+    border: 3px solid purple;
+}
+.container button{
+    width: 98%;
+    margin: 13px 0.3em;
+    border: 1px solid purple;
+    border-radius: 5px;
+    cursor: pointer;
+    padding: 14px;
+    background-color: purple;
+    color: white;
+    font-weight: 650;
+    font-size: 1.2em;
+    transition: all ease 300ms;
+}
+.container button:active{
+    scale: 1.9;
+}
+
+
+
+ 
